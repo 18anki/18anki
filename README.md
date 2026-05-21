@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Ankita 👋
 
-<!--
-**18anki/18anki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Java Backend Developer passionate about building scalable backend applications using Spring Boot, REST APIs, and MySQL.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tech Stack
+
+- Java
+- Spring Boot
+- Spring Security
+- REST APIs
+- Hibernate / JPA
+- MySQL
+- Docker
+- Git & GitHub
+- Maven
+
+---
+
+## 📌 Featured Projects
+
+### 🎓 Student Management System
+Spring Boot based application for managing students, attendance, and course workflows with REST APIs and MySQL integration.
+
+[🔗 View Project](https://github.com/18anki/student-sphere-java)
+
+------
+
+### 🚌 Automated Bus Ticket Application
+Android-based Java application for seamless bus ticket booking and fare management.
+
+[🔗 View Project](https://github.com/18anki/PravasApplication)
+
+---
+
+## 🌱 Currently Learning
+
+- Spring Security
+- JWT Authentication
+- Docker
+- Microservices Architecture
+
+---
+
+## 📫 Connect With Me
+
+- GitHub
+- LinkedIn
+- Email: yankita1804@gmail.com
