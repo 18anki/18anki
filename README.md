@@ -45,6 +45,6 @@ Android-based Java application for seamless bus ticket booking and fare manageme
 
 ## 📫 Connect With Me
 
-- GitHub
-- LinkedIn
+🔗 [GitHub](https://github.com/18anki)  
+💼 [LinkedIn](https://www.linkedin.com/in/ankita-yadav-901127244)
 - Email: yankita1804@gmail.com
